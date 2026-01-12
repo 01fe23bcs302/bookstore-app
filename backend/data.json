@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "email": "pushpahosamani50@gmail.com",
+      "password": "Pushpa"
+    },
+    {
+      "email": "hh",
+      "password": "h@gmail.com"
+    }
+  ],
+  "books": [
+    {
+      "name": "pu",
+      "author": "pp"
+    },
+    {
+      "name": "world",
+      "author": "sh"
+    },
+    {
+      "name": "hjvb",
+      "author": "njmn b"
+    },
+    {
+      "name": "sfd",
+      "author": "dfs"
+    }
+  ]
+}
